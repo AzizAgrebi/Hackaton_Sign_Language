@@ -8,10 +8,6 @@
 !.yarn/releases
 !.yarn/versions
 
-.next 
-node_modules
-*.mp4
-
 # testing
 /coverage
 

@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 25% 98%;
+    --foreground: 210 40% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 40% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 40% 8%;
+
+    --primary: 195 100% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 195 20% 94%;
+    --secondary-foreground: 195 30% 25%;
+
+    --muted: 195 15% 96%;
+    --muted-foreground: 195 10% 50%;
+
+    --accent: 175 70% 41%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 195 20% 90%;
+    --input: 195 20% 94%;
+    --ring: 195 100% 40%;
+
+    /* Custom ASL App Colors */
+    --camera-bg: 195 15% 8%;
+    --camera-border: 195 30% 25%;
+    --gloss-bg: 175 70% 41%;
+    --gloss-text: 0 0% 100%;
+    --status-active: 120 100% 40%;
+    --status-inactive: 0 0% 60%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(195 100% 40%), hsl(175 70% 41%));
+    --gradient-subtle: linear-gradient(180deg, hsl(195 15% 98%), hsl(195 20% 96%));
+    
+    /* Shadows */
+    --shadow-camera: 0 8px 32px hsl(195 100% 40% / 0.15);
+    --shadow-card: 0 4px 16px hsl(195 20% 20% / 0.1);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 195 25% 6%;
+    --foreground: 195 15% 92%;
+
+    --card: 195 20% 8%;
+    --card-foreground: 195 15% 92%;
+
+    --popover: 195 20% 8%;
+    --popover-foreground: 195 15% 92%;
+
+    --primary: 195 100% 50%;
+    --primary-foreground: 195 25% 6%;
+
+    --secondary: 195 20% 12%;
+    --secondary-foreground: 195 15% 80%;
+
+    --muted: 195 15% 10%;
+    --muted-foreground: 195 10% 60%;
+
+    --accent: 175 70% 45%;
+    --accent-foreground: 195 25% 6%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 195 15% 92%;
+
+    --border: 195 20% 15%;
+    --input: 195 20% 12%;
+    --ring: 195 100% 50%;
+
+    /* Custom ASL App Colors - Dark */
+    --camera-bg: 195 30% 4%;
+    --camera-border: 195 50% 20%;
+    --gloss-bg: 175 70% 35%;
+    --gloss-text: 0 0% 100%;
+    --status-active: 120 100% 50%;
+    --status-inactive: 0 0% 50%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
